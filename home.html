@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Akmal</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+            margin: 0;
+            padding: 20px;
+            color: #222;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 25px;
+            background-color: white;
+            border: 2px solid #555;
+        }
+
+        .judul {
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .bagian-atas {
+            display: grid;
+            grid-template-columns: 180px minmax(0, 1fr) 100px;
+            gap: 25px;
+            align-items: start;
+        }
+
+        .foto-profil {
+            width: 180px;
+            height: 150px;
+            object-fit: cover;
+            border: 1px solid #555;
+        }
+
+        .biodata h1 {
+            font-size: 30px;
+            margin: 0 0 15px;
+        }
+
+        .biodata p {
+            font-size: 14px;
+            margin: 10px 0;
+        }
+
+        .kategori {
+            text-align: center;
+            font-size: 13px;
+        }
+
+        .kategori h3 {
+            font-size: 14px;
+            text-decoration: underline;
+        }
+
+        .deskripsi {
+            margin-top: 45px;
+            font-size: 14px;
+            line-height: 1.7;
+            text-align: justify;
+        }
+
+        .deskripsi p {
+            margin-bottom: 20px;
+        }
+
+        .bagian-bawah {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1.2fr;
+            gap: 20px;
+            margin-top: 60px;
+            align-items: center;
+        }
+
+        .kotak {
+            border: 2px solid #555;
+            padding: 10px;
+            min-width: 0;
+        }
+
+        .video video {
+            width: 100%;
+            display: block;
+        }
+
+        .koleksi {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .koleksi img {
+            width: 100%;
+            height: 75px;
+            object-fit: cover;
+            border: 1px solid #777;
+        }
+
+        .lampiran h3 {
+            margin-top: 0;
+            font-size: 16px;
+        }
+
+        .lampiran a {
+            display: block;
+            font-size: 12px;
+            margin: 12px 0;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            margin-top: 25px;
+            padding-top: 10px;
+            border-top: 1px solid #555;
+            text-align: center;
+            font-size: 12px;
+        }
+
+        @media (max-width: 650px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                padding: 15px;
+            }
+
+            .bagian-atas {
+                grid-template-columns: 110px minmax(0, 1fr);
+                gap: 15px;
+            }
+
+            .foto-profil {
+                width: 110px;
+                height: 130px;
+            }
+
+            .biodata h1 {
+                font-size: 21px;
+            }
+
+            .biodata p {
+                font-size: 12px;
+                overflow-wrap: anywhere;
+            }
+
+            .kategori {
+                grid-column: 1 / -1;
+                text-align: left;
+            }
+
+            .deskripsi {
+                margin-top: 25px;
+            }
+
+            .bagian-bawah {
+                grid-template-columns: 1fr;
+                margin-top: 30px;
+            }
+
+            .koleksi img {
+                height: 120px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="judul">
+        <b>TI01 - Directory Profile Page</b>
+    </div>
+
+    <!-- Bagian foto, biodata, dan kategori -->
+    <div class="bagian-atas">
+
+        <div>
+            <img src="c:\Users\saskia mutiara\Pictures\WhatsApp Image 2026-10-22 at 08.12.22.jpeg"
+                 alt="c:\Users\saskia mutiara\Pictures\WhatsApp Image 2026-10-22 at 08.12.22.jpeg"
+                 class="foto-profil">
+        </div>
+
+        <div class="biodata">
+            <h1>Akmal Haikal Rapi</h1>
+
+            <p>Mahasiswa Teknik Informatika</p>
+            <p>Kelas: TI01</p>
+            <p>NIM: 0110226051</p>
+
+            <p>
+                Email:
+                <a href="mailto:akmalhaikalrafi@gmail.com">
+                    akmalhaikalrafi@gmail.com
+                </a>
+            </p>
+
+            <p>Hobi: Badminton</p>
+        </div>
+
+        <div class="kategori">
+            <h3>Categories</h3>
+            <p>Teknologi</p>
+            <p>Programming</p>
+            <p>Cyber Security</p>
+        </div>
+
+    </div>
+
+    <!-- Bagian deskripsi diri -->
+    <div class="deskripsi">
+
+        <p>
+            Perkenalkan, nama saya Akmal Haikal Rapi.
+            Saya adalah mahasiswa Program Studi Teknik Informatika
+            kelas TI01. Saat ini saya sedang mempelajari dasar-dasar
+            pemrograman dan pengembangan website. Saya ingin terus
+            meningkatkan kemampuan di bidang teknologi informasi.
+        </p>
+
+        <p>
+            Saya memiliki minat dalam bidang Cyber Security,
+            terutama mengenai keamanan sistem dan perlindungan data.
+            Selain belajar, saya juga memiliki hobi bermain badminton.
+            Saya percaya bahwa dengan terus berusaha dan berlatih,
+            saya dapat mengembangkan kemampuan untuk mencapai tujuan
+            yang saya inginkan.
+        </p>
+
+    </div>
+
+    <!-- Bagian video, koleksi foto, dan lampiran -->
+    <div class="bagian-bawah">
+
+        <div class="kotak video">
+            <video controls>
+                <source src="c:\Users\saskia mutiara\Pictures\WhatsApp Video 2026-10-22 at 08.05.55.mp4" type="video/mp4">
+                Browser tidak mendukung video.
+            </video>
+        </div>
+
+        <div class="kotak koleksi">
+
+            <img src="c:\Users\saskia mutiara\Pictures\WhatsApp Image 2026-10-22 at 09.27.04.jpeg" alt="foto koleksi 1">
+            <img src="c:\Users\saskia mutiara\Pictures\WhatsApp Image 2026-10-22 at 09.19.49.jpeg" alt="foto koleksi 2">
+            <img src="c:\Users\saskia mutiara\Pictures\WhatsApp Image 2026-10-22 at 09.22.00.jpeg" alt="foto koleksi 3">
+            <img src="c:\Users\saskia mutiara\Pictures\WhatsApp Image 2026-10-22 at 08.11.44.jpeg" alt="foto koleksi 4">
+
+        </div>
+
+        <div class="kotak lampiran">
+
+            <h3>Attachments</h3>
+
+            <a href="dokumen1.pdf" download>
+                c:\Users\saskia mutiara\Downloads\P05_TGS_PBL_KLP_Praktikum 3 Layout Halaman Web Kamis <Siang class="pdf"></Siang>
+            </a>
+
+            <a href="dokumen2.pdf" download>
+                c:\Users\saskia mutiara\Downloads\P03_TGS_PBL_KLP_Praktikum 1 Dasar-Dasar HTML Kamis Siang.pdf
+            </a>
+
+        </div>
+
+    </div>
+
+    <footer>git branch -M main                                             
+        Website Profil Akmal Haikal Rapi &copy; 2026
+    </footer>
+
+</div>
+
+</body>
+</html>
